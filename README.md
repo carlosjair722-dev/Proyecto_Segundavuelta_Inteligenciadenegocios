@@ -6,13 +6,17 @@ Proyecto de análisis predictivo que estima el riesgo de enfermedades respirator
 
 Se construyen 3 modelos de clasificación binaria (Regresión Logística, Random Forest, XGBoost) y se presentan los resultados en un dashboard interactivo con Streamlit.
 
+## Enlaces del Proyecto
+
+- **Dashboard Interactivo:** [Riesgo Respiratorio en México](https://proyectosegundavueltainteligenciadenegocios-b8bughwjbhtgslgcgl.streamlit.app/)
+- **Documento del Proyecto:** [Reporte_Proyecto_Riesgo_Respiratorio.pdf](./Reporte_Proyecto_Riesgo_Respiratorio.pdf)
+
 ## Estructura del Proyecto
 
 ```
 proyecto_entrega/
-├── CONTEXTO_PROYECTO.md           # Documentación detallada del proyecto
-├── REPORTE_PROYECTO.md            # Reporte completo del proyecto
 ├── README.md                      # Este archivo
+├── Reporte_Proyecto_Riesgo_Respiratorio.pdf # Reporte completo del proyecto
 ├── requirements.txt               # Dependencias de Python
 ├── modelado_riesgo_respiratorio.py # Script de modelado (EDA + modelos)
 ├── dashboard.py                   # Dashboard interactivo (Streamlit)
